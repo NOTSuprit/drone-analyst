@@ -1,0 +1,11 @@
+[server]
+maxUploadSize = 50
+headless = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#4F8BF9"

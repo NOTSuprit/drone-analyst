@@ -1,0 +1,13 @@
+# Complete application requirements for the uploaded-video LIVE_AI workflow.
+streamlit==1.68.0
+streamlit-image-coordinates>=0.4.1
+opencv-python-headless>=4.9
+ultralytics>=8.3
+numpy>=1.26
+pandas>=2.0
+pydantic>=2.5
+python-dotenv>=1.0
+langgraph>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+chromadb>=1.0
